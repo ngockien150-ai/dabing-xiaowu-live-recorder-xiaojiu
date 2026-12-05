@@ -1,0 +1,133 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/mark.svg"><title>大冰的小屋直播录音台小九 · 多账号工作台</title><link rel="stylesheet" href="/desk.css"><script src="/desk.js" defer></script></head><body>
+
+<header><div class="wrap">
+<div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#196c53"/>
+<path d="M9 16v4m4.5-8v12M18 9v18m4.5-15v12m4.5-8v4" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/></svg>大冰的小屋直播录音台小九</div>
+<nav aria-label="工作台"><button data-view="monitor" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v13H3z M8 21h8 M12 18v3 M6 12h3l2-4 2 7 2-4h3"/></svg>实时监控</button><button data-view="history" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2-5.7L3 9m0-5v5h5 M12 7v5l3 2"/></svg>历史录制</button><button data-view="help" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5Q8 2 3 4v15q5-2 9 1 4-3 9-1V4q-5-2-9 1v15"/></svg>使用说明</button></nav>
+<div class="controls"><label class="theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18m0 0v18m3-16v14m3-12v10"/></svg><select id="theme" aria-label="封面和背景"><option value="light">暖白</option><option value="blue">深蓝</option></select><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
+<button id="folder"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5q0-1 1-1h5l2 2h8q1 0 1 1v3 M3 19l3-9h16l-3 9Z"/></svg>保存目录</button></div>
+</div></header>
+<main class="wrap">
+<section class="mast"><div><h1 id="title">实时监控</h1><p id="desc">同时监测抖音和快手，独立录制每个直播间。</p></div><svg class="wave" aria-hidden="true" viewBox="0 0 660 140" fill="none" stroke="currentColor"><path opacity=".24" stroke-width=".85" d="M0 88 C120 89,150 9,255 84 S400 144,480 52 C560 5.5,610 6.5,660 21"/>
+<path opacity=".24" stroke-width=".85" d="M0 89 C120 90,150 12,255 83 S400 141,480 53 C560 7.0,610 8.0,660 23"/>
+<path opacity=".24" stroke-width=".85" d="M0 90 C120 91,150 15,255 82 S400 138,480 54 C560 8.5,610 9.5,660 25"/>
+<path opacity=".24" stroke-width=".85" d="M0 91 C120 92,150 18,255 81 S400 135,480 55 C560 10.0,610 11.0,660 27"/>
+<path opacity=".24" stroke-width=".85" d="M0 92 C120 93,150 21,255 80 S400 132,480 56 C560 11.5,610 12.5,660 29"/>
+<path opacity=".24" stroke-width=".85" d="M0 93 C120 94,150 24,255 79 S400 129,480 57 C560 13.0,610 14.0,660 31"/>
+<path opacity=".24" stroke-width=".85" d="M0 94 C120 95,150 27,255 78 S400 126,480 58 C560 14.5,610 15.5,660 33"/>
+<path opacity=".24" stroke-width=".85" d="M0 95 C120 96,150 30,255 77 S400 123,480 59 C560 16.0,610 17.0,660 35"/>
+<path opacity=".24" stroke-width=".85" d="M0 96 C120 97,150 33,255 76 S400 120,480 60 C560 17.5,610 18.5,660 37"/>
+<path opacity=".24" stroke-width=".85" d="M0 97 C120 98,150 36,255 75 S400 117,480 61 C560 19.0,610 20.0,660 39"/>
+<path opacity=".24" stroke-width=".85" d="M0 98 C120 99,150 39,255 74 S400 114,480 62 C560 20.5,610 21.5,660 41"/>
+<path opacity=".24" stroke-width=".85" d="M0 99 C120 100,150 42,255 73 S400 111,480 63 C560 22.0,610 23.0,660 43"/>
+<path opacity=".24" stroke-width=".85" d="M0 100 C120 101,150 45,255 72 S400 108,480 64 C560 23.5,610 24.5,660 45"/>
+<path opacity=".24" stroke-width=".85" d="M0 101 C120 102,150 48,255 71 S400 105,480 65 C560 25.0,610 26.0,660 47"/>
+<path opacity=".24" stroke-width=".85" d="M0 102 C120 103,150 51,255 70 S400 102,480 66 C560 26.5,610 27.5,660 49"/>
+<path opacity=".24" stroke-width=".85" d="M0 103 C120 104,150 54,255 69 S400 99,480 67 C560 28.0,610 29.0,660 51"/>
+<path opacity=".24" stroke-width=".85" d="M0 104 C120 105,150 57,255 68 S400 96,480 68 C560 29.5,610 30.5,660 53"/>
+<path opacity=".24" stroke-width=".85" d="M0 105 C120 106,150 60,255 67 S400 93,480 69 C560 31.0,610 32.0,660 55"/>
+<path opacity=".24" stroke-width=".85" d="M0 106 C120 107,150 63,255 66 S400 90,480 70 C560 32.5,610 33.5,660 57"/>
+<path opacity=".24" stroke-width=".85" d="M0 107 C120 108,150 66,255 65 S400 87,480 71 C560 34.0,610 35.0,660 59"/>
+<path opacity=".24" stroke-width=".85" d="M0 108 C120 109,150 69,255 64 S400 84,480 72 C560 35.5,610 36.5,660 61"/>
+<path opacity=".24" stroke-width=".85" d="M0 109 C120 110,150 72,255 63 S400 81,480 73 C560 37.0,610 38.0,660 63"/>
+<path opacity=".24" stroke-width=".85" d="M0 110 C120 111,150 75,255 62 S400 78,480 74 C560 38.5,610 39.5,660 65"/>
+<path opacity=".24" stroke-width=".85" d="M0 111 C120 112,150 78,255 61 S400 75,480 75 C560 40.0,610 41.0,660 67"/>
+<path opacity=".24" stroke-width=".85" d="M0 112 C120 113,150 81,255 60 S400 72,480 76 C560 41.5,610 42.5,660 69"/>
+<path opacity=".24" stroke-width=".85" d="M0 113 C120 114,150 84,255 59 S400 69,480 77 C560 43.0,610 44.0,660 71"/>
+<path opacity=".24" stroke-width=".85" d="M0 114 C120 115,150 87,255 58 S400 66,480 78 C560 44.5,610 45.5,660 73"/>
+<path opacity=".38" stroke-dasharray="2 5" d="M20 72H651 M380 8V136 M236 13V120 M524 22V113"/>
+<path stroke-width="3" stroke-linecap="round" d="M200 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M205 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M210 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M215 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M220 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M225 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M230 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M235 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M240 70.9v2.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M245 70.8v2.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M250 70.8v2.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M255 70.0v4.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M260 70.4v3.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M265 68.4v7.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M270 67.8v8.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M275 67.8v8.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M280 62.0v20.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M285 67.0v10.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M290 60.3v23.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M295 61.7v20.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M300 65.1v13.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M305 58.8v26.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M310 66.9v10.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M315 62.7v18.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M320 64.2v15.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M325 66.7v10.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M330 59.7v24.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M335 65.8v12.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M340 57.1v29.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M345 55.2v33.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M350 60.2v23.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M355 40.2v63.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M360 57.3v29.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M365 40.0v64.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M370 38.4v67.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M375 53.1v37.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M380 25.5v93.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M385 53.1v37.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M390 38.4v67.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M395 40.0v64.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M400 57.2v29.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M405 39.8v64.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M410 60.0v24.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M415 54.4v35.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M420 55.9v32.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M425 64.9v14.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M430 56.4v31.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M435 64.9v14.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M440 60.5v23.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M445 57.9v28.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M450 64.6v14.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M455 52.1v39.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M460 62.1v19.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M465 56.9v30.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M470 54.5v35.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M475 64.6v14.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M480 55.7v32.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M485 65.1v13.8"/>
+<path stroke-width="3" stroke-linecap="round" d="M490 64.3v15.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M495 64.7v14.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M500 69.2v5.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M505 67.7v8.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M510 70.0v4.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M515 70.2v3.6"/>
+<path stroke-width="3" stroke-linecap="round" d="M520 70.4v3.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M525 70.9v2.2"/>
+<path stroke-width="3" stroke-linecap="round" d="M530 70.8v2.4"/>
+<path stroke-width="3" stroke-linecap="round" d="M535 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M540 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M545 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M550 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M555 71.0v2.0"/>
+<path stroke-width="3" stroke-linecap="round" d="M560 71.0v2.0"/></svg></section>
+<div id="alert" role="status" hidden></div>
+<section data-page="monitor">
+<div class="stats card"><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v13H3z M8 21h8 M12 18v3 M6 12h3l2-4 2 7 2-4h3"/></svg><span>直播间总数</span><strong id="count-monitor">0</strong></div><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a10 10 0 0 0 0 14m3-11a6 6 0 0 0 0 8M19 5a10 10 0 0 1 0 14m-3-11a6 6 0 0 1 0 8 M12 10a2 2 0 1 0 .01 0z"/></svg><span>正在直播</span><strong id="count-live">0</strong></div><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17q2-2 2-7a6 6 0 0 1 12 0q0 5 2 7H4zM10 20q2 2 4 0 M12 4V2"/></svg><span>自动值守</span><strong id="count-arm">0</strong></div><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .01 0z M12 9a3 3 0 1 0 .01 0z"/></svg><span>正在录制</span><strong id="count-record">0</strong></div></div>
+<div class="card board">
+<div class="sectionhead"><h2>直播间 <small id="summary">0 / 8</small></h2>
+<div class="tools"><button class="outline" id="demo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg>体验双路演示</button><button class="primary" id="openAdd"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>添加直播间</button></div></div>
+<div class="columns"><span>主播 / 平台</span><span>开播状态</span><span>在线人数</span><span>点赞</span><span>累计观看</span><span>录制与操作</span></div>
+<div id="rooms"><div class="empty" id="roomEmpty"><button id="firstAdd" aria-label="添加第一个直播间"><svg viewBox="0 0 144 84" class="emptyArt" aria-hidden="true">
+<ellipse cx="72" cy="74" rx="51" ry="4" fill="#eaf2ee"/>
+<g stroke="#c4dbd0" fill="none" stroke-width="1.4" stroke-linecap="round"><path d="M18 39h10m-5-5v10m98 9h7m-3.5-3.5v7M105 11h7m-3.5-3.5v7"/><circle cx="32" cy="16" r="2"/></g>
+<g stroke="#56947d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path fill="#e1efe8" d="M65 57l-1 14h16l-1-14 M58 72h28"/><rect x="37" y="12" width="70" height="49" rx="7" fill="#fff"/><rect x="42" y="17" width="60" height="36" rx="3" stroke="none" fill="#eff6f2"/>
+<path fill="none" d="M52 36h11l4-7 5 14 5-18 4 11h10"/></g><circle cx="103" cy="53" r="12" fill="#23765b" stroke="white" stroke-width="3"/>
+<path d="M98 53h10m-5-5v10" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></button><h3>还没有直播间</h3><p>添加直播间链接或房间号，开始监测。</p></div></div>
+</div></section>
+<section data-page="history" class="card" hidden><div class="sectionhead"><h2>最近录制</h2><button class="outline" id="refresh"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 17-4m0-5v5h-5M21 12a9 9 0 0 1-17 4m0 5v-5h5"/></svg>刷新</button></div><div id="history"></div></section>
+<section data-page="help" class="card guide" hidden><h2>并发录制与开播检测</h2><ol><li>最多添加 8 个直播间，可混合抖音、快手，也可添加同平台的不同主播。直播间可识别时，每隔几秒更新状态。未检测到播放时显示“待确认”。</li><li>逐个点“立即录制”，在 Chrome 的选择器中选择该账号的标签页，并勾选分享标签页音频。各路同时写入独立文件夹。</li><li>要等开播再录，点“开播自动录”并选择标签页。保持工作台和对应标签页打开。确认开播后自动录制，明确下播后自动保存并继续值守。遇到“待确认”，可查看直播间并手动开始或停止。</li><li>未开播或待确认的后台房间约每两分钟刷新复查。刷新工作台或退出 Chrome 后，下次需要重新授权标签页共享。请勿合盖或休眠。</li><li>指标来自网页可见内容。录制文件包括录像、数据 CSV、弹幕 JSONL 和 SRT 字幕，共用该账号的录像起点。只录制你有权保存的内容。</li></ol><h2>封面和背景</h2><p>右上角可选择暖白或深蓝，重开应用后沿用上次选择。切换外观不影响录像。</p></section>
+<footer><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5l8-3 8 3v6q0 6-8 11-8-5-8-11z M8 12l3 3 5-6"/></svg>录像和数据仅保存在本机</span><span>影片 &nbsp; / &nbsp; 直播录制</span></footer>
+</main>
+<dialog id="addDialog" aria-labelledby="addTitle"><div class="dialoghead"><h2 id="addTitle">添加直播间</h2><button id="closeAdd" aria-label="关闭"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+<p>添加后会在后台打开直播间。需要登录或验证时，点“查看直播间”前往对应标签页。</p><div id="addError" role="alert" hidden></div><form id="addForm" class="addform"><label>平台<select id="platform"><option value="dy">抖音直播</option><option value="ks">快手直播</option></select></label><label>账号备注（选填）<input id="label" maxlength="40" placeholder="例如 主播昵称" autocomplete="off"></label><label class="widefield">直播间链接或房间号<input id="url" required placeholder="粘贴这个主播的直播间链接或分享文字" autocomplete="off" spellcheck="false"></label><button id="add" class="primary">添加监测</button></form></dialog>
+<dialog id="pick" aria-label="校准网页采集"><h2>校准网页采集</h2><p>选择需要校准的项目，然后到直播间点一下对应的数字或完整弹幕。完成后切回工作台。本次页面内有效。</p><div class="picklist"><button data-pick="online">在线人数 ↗</button><button data-pick="likes">点赞 ↗</button><button data-pick="views">累计观看 ↗</button><button data-pick="chat">弹幕行 ↗</button></div><button id="closePick" class="outline">关闭</button></dialog>
+</body></html>
